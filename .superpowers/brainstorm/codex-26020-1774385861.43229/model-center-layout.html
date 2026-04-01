@@ -1,0 +1,162 @@
+<h2>Model Center V1</h2>
+<p class="subtitle">Goal: save multiple model configurations, set one global default, and keep Aura minimal.</p>
+
+<div class="cards">
+  <div class="card" data-choice="a-minimal-vault" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div class="mockup">
+        <div class="mockup-header">A. Minimal Vault</div>
+        <div class="mockup-body" style="display:flex; gap:12px; min-height:260px;">
+          <div style="width:34%; border:1px solid rgba(255,255,255,0.08); border-radius:16px; padding:12px; background:rgba(255,255,255,0.03); display:flex; flex-direction:column; gap:10px;">
+            <div class="label">Configs</div>
+            <div style="padding:10px 12px; border-radius:12px; border:1px solid rgba(0,234,255,0.35); background:rgba(0,234,255,0.08); color:#9befff;">OpenAI Production</div>
+            <div style="padding:10px 12px; border-radius:12px; border:1px solid rgba(255,255,255,0.08);">Gemini Fast</div>
+            <div style="padding:10px 12px; border-radius:12px; border:1px solid rgba(255,255,255,0.08);">Claude Writing</div>
+            <div style="margin-top:auto; padding:8px 12px; border-radius:999px; border:1px dashed rgba(255,255,255,0.16); text-align:center;">+ New Config</div>
+          </div>
+          <div style="flex:1; border:1px solid rgba(255,255,255,0.08); border-radius:16px; padding:14px; background:linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02)); display:flex; flex-direction:column; gap:12px;">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <div>
+                <div style="font-weight:700;">OpenAI Production</div>
+                <div class="subtitle" style="margin:4px 0 0 0;">Default global runtime profile</div>
+              </div>
+              <div style="padding:6px 10px; border-radius:999px; background:rgba(0,234,255,0.1); color:#9befff; font-size:12px;">Default</div>
+            </div>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px;">
+              <div class="mock-input">Provider: OpenAI</div>
+              <div class="mock-input">Model: gpt-4o</div>
+              <div class="mock-input">Temperature: 0.7</div>
+              <div class="mock-input">Max Tokens: 4096</div>
+            </div>
+            <div class="mock-input">API Key / Base URL</div>
+            <div style="display:flex; gap:10px; margin-top:auto;">
+              <button class="mock-button" style="background:rgba(0,234,255,0.14); border-color:rgba(0,234,255,0.35); color:#baf5ff;">Test</button>
+              <button class="mock-button">Save</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>Minimal Vault</h3>
+      <p>Left list, right detail panel. Cleanest information hierarchy and the best fit for Aura.</p>
+      <div class="pros-cons">
+        <div class="pros">
+          <h4>Pros</h4>
+          <ul>
+            <li>Easy to scan and switch default</li>
+            <li>Feels elegant, calm, and premium</li>
+            <li>Natural base for future runtime picker</li>
+          </ul>
+        </div>
+        <div class="cons">
+          <h4>Cons</h4>
+          <ul>
+            <li>Only one detail panel visible at a time</li>
+            <li>Slightly more navigation clicks</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card" data-choice="b-control-matrix" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div class="mockup">
+        <div class="mockup-header">B. Control Matrix</div>
+        <div class="mockup-body" style="display:flex; flex-direction:column; gap:12px; min-height:260px;">
+          <div class="mock-nav">OpenAI | Gemini | Anthropic | Ollama</div>
+          <div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:10px;">
+            <div style="padding:12px; border-radius:14px; border:1px solid rgba(255,255,255,0.08); background:rgba(255,255,255,0.04);">
+              <div style="font-weight:700;">OpenAI Prod</div>
+              <div class="subtitle" style="margin-top:8px;">gpt-4o</div>
+            </div>
+            <div style="padding:12px; border-radius:14px; border:1px solid rgba(255,255,255,0.08); background:rgba(255,255,255,0.04);">
+              <div style="font-weight:700;">OpenAI Proxy</div>
+              <div class="subtitle" style="margin-top:8px;">gpt-4.1</div>
+            </div>
+            <div style="padding:12px; border-radius:14px; border:1px dashed rgba(255,255,255,0.18); display:flex; align-items:center; justify-content:center;">
+              + New
+            </div>
+          </div>
+          <div style="border:1px solid rgba(255,255,255,0.08); border-radius:14px; padding:12px; background:rgba(0,0,0,0.18); flex:1;">
+            <div class="label">Selected Config Details</div>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:10px;">
+              <div class="mock-input">Model / Base URL</div>
+              <div class="mock-input">Params</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>Control Matrix</h3>
+      <p>Closer to a settings center from a mature competitor, with provider grouping and visible config cards.</p>
+      <div class="pros-cons">
+        <div class="pros">
+          <h4>Pros</h4>
+          <ul>
+            <li>Feels powerful and scalable</li>
+            <li>Easy to compare configs side by side</li>
+            <li>Strong base for future model discovery</li>
+          </ul>
+        </div>
+        <div class="cons">
+          <h4>Cons</h4>
+          <ul>
+            <li>Heavier and more dashboard-like</li>
+            <li>Risks drifting away from Aura minimalism</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card" data-choice="c-command-deck" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div class="mockup">
+        <div class="mockup-header">C. Command Deck</div>
+        <div class="mockup-body" style="display:flex; flex-direction:column; gap:12px; min-height:260px;">
+          <div style="display:flex; gap:10px;">
+            <div style="padding:8px 12px; border-radius:999px; border:1px solid rgba(0,234,255,0.35); color:#9befff;">Default: Gemini Fast</div>
+            <div style="padding:8px 12px; border-radius:999px; border:1px solid rgba(255,255,255,0.08);">3 Profiles</div>
+          </div>
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px;">
+            <div style="padding:14px; border-radius:16px; border:1px solid rgba(255,255,255,0.08); background:rgba(255,255,255,0.04);">
+              <div style="font-weight:700;">Gemini Fast</div>
+              <div class="subtitle" style="margin-top:8px;">Click to use as default</div>
+            </div>
+            <div style="padding:14px; border-radius:16px; border:1px solid rgba(255,255,255,0.08); background:rgba(255,255,255,0.04);">
+              <div style="font-weight:700;">Claude Writing</div>
+              <div class="subtitle" style="margin-top:8px;">Click to edit</div>
+            </div>
+          </div>
+          <div style="border:1px dashed rgba(255,255,255,0.16); border-radius:16px; padding:16px; text-align:center; margin-top:auto;">
+            Detail editing opens in a focused modal
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>Command Deck</h3>
+      <p>Fast and sleek for a small number of profiles, but it hides detail editing behind an extra layer.</p>
+      <div class="pros-cons">
+        <div class="pros">
+          <h4>Pros</h4>
+          <ul>
+            <li>Very light and stylish</li>
+            <li>Great when configs stay under 5</li>
+            <li>Feels sharp on smaller screens</li>
+          </ul>
+        </div>
+        <div class="cons">
+          <h4>Cons</h4>
+          <ul>
+            <li>Less transparent for detailed settings</li>
+            <li>Becomes clumsy as profiles grow</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
